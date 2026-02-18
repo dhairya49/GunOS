@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gun-os"
+version = "0.1.0"
+description = "Voice-first, agentic AI operating layer."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "dhairya" }]
+
+[tool.setuptools.packages.find]
+where = ["."]
+exclude = ["tests*"]
